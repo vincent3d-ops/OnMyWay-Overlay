@@ -1,12 +1,16 @@
-# OnMyWay Overlay — Kompakt 10
+# OnMyWay Overlay — Kompakt 11
 
 Optional Windows companion for [OnMyWay on CurseForge](https://www.curseforge.com/wow/addons/onmyway-lfg-player-locations-travel-time). Shows Armory GearScore/iLvl for visible Group Finder applicants and GearScore beside visible guild members, including offline members shown in the roster. Other players do not need this app. Travel estimates and filters work without it.
 
 ## Download
 
-Download **OnMyWay-Overlay-Kompakt10-Windows.zip** from [Releases](https://github.com/vincent3d-ops/OnMyWay-Overlay/releases), extract it and start **OnMyWayOverlay.exe**. The ZIP includes the complete English/German guide and privacy details. Source and SHA-256 checksums are provided with the release.
+Download **OnMyWay-Overlay-Kompakt11-Windows.zip** from [Releases](https://github.com/vincent3d-ops/OnMyWay-Overlay/releases), extract it and start **OnMyWayOverlay.exe**. The ZIP includes the complete English/German guide and privacy details. Source and SHA-256 checksums are provided with the release.
 
-Requirements: Windows, .NET Framework 4.8, OnMyWay 1.15.0 or later, and WoW Forever in windowed/borderless mode. The app interface is German. No installer or administrator access is required. The executable is unsigned; keep Windows security protections enabled.
+Requirements: Windows, .NET Framework 4.8, OnMyWay 1.15.0 or later, and WoW Forever in windowed/borderless mode. The app supports English & German. Choose Auto / Automatisch, Deutsch or English in the top-right dropdown; the selection applies immediately and stays saved. Automatic mode follows the Windows display language: German on German Windows, English otherwise. No installer or administrator access is required. The executable is unsigned; keep Windows security protections enabled.
+
+## Language selection — English & German
+
+Choose **Auto / Automatisch**, **Deutsch**, or **English** at the top-right. API credentials, region and offsets are retained. The companion language is independent of the WoW/addon language.
 
 ## Setup
 
@@ -25,9 +29,12 @@ The optional app decodes visible character names from a small optical data strip
 
 Settings/caches stay in `%LOCALAPPDATA%\OnMyWayOverlay`; the Client Secret is encrypted for your Windows account using DPAPI. Do not share that folder. There is no telemetry, updater or Windows autostart. Start/stop briefly activates WoW and sends Ctrl+Alt+Shift+F11/F12 to toggle the strip.
 
-Scores reflect the latest available Armory equipment, not live inspection. Missing public profiles/equipment are not treated as zero. Classic GearScore slot weighting includes Hunter adjustments. iLvl is the rounded-down mean of equipped item levels excluding shirt, tabard and ammunition; it can differ from the native game statistic. Scoring calculations are unchanged in Kompakt 10.
+Scores reflect the latest available Armory equipment, not live inspection. Missing public profiles/equipment are not treated as zero. Classic GearScore slot weighting includes Hunter adjustments. iLvl is the rounded-down mean of equipped item levels excluding shirt, tabard and ammunition; it can differ from the native game statistic. Scoring calculations are unchanged in Kompakt 11.
 
 ## Deutsch
+
+Oben rechts **Auto / Automatisch**, **Deutsch** oder **English** auswählen. Die Änderung wirkt sofort und bleibt gespeichert. Bei Automatisch verwendet deutsches Windows Deutsch, sonst Englisch. API-Daten, Region und Position bleiben erhalten.
+
 
 ZIP unter Releases herunterladen, entpacken und EXE starten. OnMyWay ab 1.15.0 installieren und einmal `/reload` eingeben. Eigenen API-Client bei Battle.net anlegen und persönliche Client-ID/Client-Secret in der App eintragen. Region wählen, **Speichern & prüfen**, anschließend **Overlay starten**. Zu WoW wechseln und Gruppensuche oder Gildenmitgliederliste öffnen. Beim Scrollen werden weitere sichtbare Namen abgefragt. **Overlay stoppen** blendet Anzeige und Datenzeile aus, **Beenden** schließt die App.
 
